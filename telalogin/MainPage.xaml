@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="telalogin.MainPage">
+
+    <ScrollView>
+        <Grid
+        Padding="40"
+        RowSpacing="15"
+        ColumnSpacing="10">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <Image 
+                Source="logoatvd.png"
+                Grid.Row="0"
+                Grid.ColumnSpan="2"
+                HeightRequest="100"
+                WidthRequest="100"
+                HorizontalOptions="Center"
+                Aspect="AspectFit"/>
+
+            <Label 
+                x:Name="lblTeste"
+                Text="Ra, Email ou CPF"
+                Grid.Row="1"/>
+
+            <Entry
+                x:Name="txtEntrada" 
+                Margin="0"
+                Grid.Row="2"
+                Placeholder=""/>
+
+            <Button
+                x:Name="btnClear"
+                Grid.Row="2"
+                Grid.Column="1"
+                FontSize="Small"
+                Text="Limpar"
+                BackgroundColor="LightGray"/>
+
+            <Label 
+                x:Name="lblSenha"
+                Text="Senha"
+                Grid.Row="3"/>
+
+            <Entry
+                x:Name="txtSenha" 
+                Margin="0"
+                Grid.Row="4"
+                Placeholder=""/>
+
+            <Button
+                x:Name="btnClear1"
+                Grid.Row="4"
+                Grid.Column="1"
+                FontSize="Small"
+                Text="Limpar"
+                BackgroundColor="LightGray"/>
+
+            <Button  
+                x:Name="btnAcessar"  
+                Text="Acessar"  
+                BackgroundColor="LightGray"  
+                Grid.Row="5"
+                Grid.ColumnSpan="2"/>
+
+            <Label
+                x:Name="Conta"
+                Text="Não Possui Conta? Cadastre-se aqui."
+                Grid.Row="6"
+                Grid.ColumnSpan="2"
+                HorizontalOptions="Center"
+                VerticalOptions="Center"/>
+
+            <Label
+                x:Name="Forget"
+                Text="Esqueceu a senha? Clique aqui."
+                Grid.Row="7"
+                Grid.ColumnSpan="2"
+                HorizontalOptions="Center"
+                VerticalOptions="Center"/>
+
+        </Grid>
+    </ScrollView>
+
+
+</ContentPage>
