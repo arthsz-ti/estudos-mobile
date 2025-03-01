@@ -1,0 +1,212 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Calculadora_pproj.MainPage">
+
+    <ScrollView>
+
+        <Grid
+        Padding="15"
+        RowSpacing="10"
+        ColumnSpacing="15">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+
+            <Entry
+        x:Name="ValoresDoCalculo" 
+        Margin="0"
+        Grid.Row="0"
+        Grid.ColumnSpan="4"
+        Placeholder="Digite um número"/>
+
+            <Button
+        x:Name="btnPercentual"
+        Grid.Row="2"
+        FontSize="Small"
+        Text="%"
+        Grid.Column="0"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btnCE"
+        Grid.Row="2"
+        FontSize="Small"
+        Text="CE"
+        Grid.Column="1"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btnC"
+        Grid.Row="2"
+        Grid.Column="2"
+        Text="C"
+        BackgroundColor="LightGray"
+        FontSize="Small"/>
+
+            <Button
+        x:Name="btnOpcao"
+        Grid.Row="2"
+        Grid.Column="3"
+        Text="..."
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btn1XInverso"
+        Grid.Row="3"
+        Text="1/X"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btnXPotencial1"
+        Grid.Row="3"
+        Grid.Column="1"
+        Text="X^1"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btnRaiz"
+        Grid.Row="3"
+        Grid.Column="2"
+        Text="Raiz^2"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btnDivisao"
+        Grid.Row="3"
+        Grid.Column="3"
+        Text="/"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btn7"
+        Grid.Row="4"
+        Grid.Column="0"
+        Text="7"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btn8"
+        Grid.Row="4"
+        Grid.Column="1"
+        Text="8"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btn9"
+        Grid.Row="4"
+        Grid.Column="2"
+        Text="9"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btnMultiplicacao"
+        Grid.Row="4"
+        Grid.Column="3"
+        Text="X"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btn4"
+        Grid.Row="5"
+        Grid.Column="0"
+        Text="4"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btn5"
+        Grid.Row="5"
+        Grid.Column="1"
+        Text="5"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btn6"
+        Grid.Row="5"
+        Grid.Column="2"
+        Text="6"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btnSubtracao"
+        Grid.Row="5"
+        Grid.Column="3"
+        Text="-"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btn1n"
+        Grid.Row="6"
+        Grid.Column="0"
+        Text="1"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btn2"
+        Grid.Row="6"
+        Grid.Column="1"
+        Text="2"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btn3"
+        Grid.Row="6"
+        Grid.Column="2"
+        Text="3"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btnAdicao"
+        Grid.Row="6"
+        Grid.Column="3"
+        Text="+"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btnTrocarSinal"
+        Grid.Row="7"
+        Grid.Column="0"
+        Text="+/-"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btn0"
+        Grid.Row="7"
+        Grid.Column="1"
+        Text="0"
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btnPonto"
+        Grid.Row="7"
+        Grid.Column="2"
+        Text="."
+        BackgroundColor="LightGray"/>
+
+            <Button
+        x:Name="btnIgual"
+        Grid.Row="7"
+        Grid.Column="3"
+        Text="="
+        BackgroundColor="LightGray"/>
+
+        </Grid>
+
+    </ScrollView>
+
+</ContentPage>
