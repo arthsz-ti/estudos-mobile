@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Cliente.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30,0" Spacing="25">
+
+            <Label 
+                x:Name="lblNomeCompleto"
+                Text="Nome Completo:" />
+            <Entry
+                x:Name="etrNomeCompleto"
+                Placeholder="Digite seu nome completo" />
+
+            <Label
+                x:Name="lblCpf"
+                Text="CPF:" />
+            <Entry
+                x:Name="etrCpf"
+                Placeholder="Digite seu CPF" />
+
+            <Label
+                x:Name="lblEmail"
+                Text="E-mail:" />
+            <Entry
+                x:Name="etrEmail"
+                Placeholder="Digite seu e-mail" />
+
+            <Label
+                x:Name="lblTelefone"
+                Text="Telefone:" />
+            <Entry
+                x:Name="etrTelefone"
+                Placeholder="Digite seu telefone"/>
+
+            <Label
+                x:Name="lblEndereco"
+                Text="Endereço:" />
+            <Entry
+                x:Name="etrEndereco"
+                Placeholder="Digite seu endereço" />
+
+            <Label
+                x:Name="lblDataNascimento"
+                Text="Data de Nascimento:" />
+            <Entry
+                x:Name="etrDataNascimento"
+                Placeholder="Digite sua data de nascimento" />
+
+            <Label
+                x:Name="lblCep"
+                Text="CEP:" />
+            <Entry
+                x:Name="etrCep"
+                Placeholder="Digite seu CEP" />
+
+            <Label
+                x:Name="lblCidade"
+                Text="Cidade:" />
+            <Entry
+                x:Name="etrCidade"
+                Placeholder="Digite sua cidade" />
+
+            <Label
+                x:Name="lblEstado"
+                Text="Estado:" />
+            <Entry
+                x:Name="etrEstado"
+                Placeholder="Digite seu estado" />
+
+            <Picker
+                x:Name="pickerSexo"
+                Title="Selecione o gênero">
+                <Picker.Items>
+                    <x:String>Feminino</x:String>
+                    <x:String>Masculino</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label 
+                x:Name="lblClienteAtivo"
+                Text="Cliente Ativo?" />
+
+            <HorizontalStackLayout>
+                <CheckBox 
+                    x:Name="chkClienteAtivo"
+                    Color="Green"
+                    IsChecked="False"/>
+                <Label 
+                    Text="Sim"
+                    FontSize="16"
+                    VerticalOptions="Center"
+                    Margin="5,0,0,0"/>
+            </HorizontalStackLayout>
+
+            <Label
+                x:Name="lblSatisfacao"
+                Text="Nível de Satisfação:" />
+            <Slider 
+                x:Name="sldSatisfacao"
+                Minimum="0"
+                Maximum="10"
+                Value="5" />
+
+            <VerticalStackLayout Spacing="10">
+                <Button
+                    x:Name="btnGravar"
+                    Text="Gravar"
+                    Background="Blue"
+                    HorizontalOptions="Center"
+                    WidthRequest="200"/>
+
+                <Button
+                    x:Name="btnVoltar"
+                    Text="Voltar"
+                    Background="Red"
+                    HorizontalOptions="Center"
+                    WidthRequest="200"/>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
+
