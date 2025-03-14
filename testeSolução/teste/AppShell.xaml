@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="teste.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:teste"
+    xmlns:pages="clr-namespace:teste.Page"
+    Shell.FlyoutBehavior="Flyout"
+    Shell.TabBarIsVisible="False"
+    
+    Title="teste">
+
+    <!-- Other code remains unchanged -->
+
+    <FlyoutItem Title=":: MENU PRINCIPAL ::.."
+                FlyoutDisplayOptions="AsMultipleItems">
+
+        <ShellContent Title="Home"
+                      ContentTemplate="{DataTemplate local:MainPage}"
+                      Route="MainPage"
+                      Icon="dotnet_bot.png"/>
+
+        <ShellContent Title="Média Simples"
+                      ContentTemplate="{DataTemplate pages:MediaSimplesPage}"
+                      Route="MediaSimplesPage" 
+                      Icon="dotnet_bot.png"/>
+
+        <ShellContent Title="Média Composta"
+                      ContentTemplate="{DataTemplate pages:MediaCompostaPage}"
+                      Route="MediaCompostaPage" 
+                      Icon="dotnet_bot.png"/>
+
+        <ShellContent Title="Sobre este App"
+                      ContentTemplate="{DataTemplate pages:SobrePage}"
+                      Route="SobrePage"
+                      Icon="dotnet_bot.png"/>
+
+    </FlyoutItem>
+
+</Shell>
