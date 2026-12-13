@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CadastroAluno.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30,0" Spacing="25">
+
+            <Label 
+                x:Name="lblRegistroAcademico"
+                Text="Registro Acadêmico:" />
+
+            <Entry
+                x:Name="etrRegistroAcademico"
+                Placeholder="Digite aqui seu registro acadêmico"
+                Background="White" />
+
+            <Label
+                x:Name="lblNomeCompleto"
+                Text="Nome Completo:" />
+
+            <Entry
+                x:Name="etrNomeCompleto"
+                Placeholder="Digite aqui seu nome completo"
+                Background="White" />
+
+            <Label
+                x:Name="lblDataNascimento"
+                Text="Data de Nascimento:" />
+
+            <Entry
+                x:Name="etrDataNascimento"
+                Placeholder="Digite sua data de nascimento"
+                Background="White" />
+
+            <Label 
+                x:Name="lblSexo"
+                Text="Sexo:" />
+
+            <Picker
+                x:Name="pickerSexo"
+                Title="Selecione o sexo">
+                <Picker.Items>
+                    <x:String>Feminino</x:String>
+                    <x:String>Masculino</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label
+                x:Name="lblEmail"
+                Text="E-mail:" />
+
+            <Entry
+                x:Name="etrEmail"
+                Placeholder="Digite seu e-mail"
+                Background="White" />
+
+            <Label
+                x:Name="lblCpf"
+                Text="CPF:" />
+
+            <Entry
+                x:Name="etrCpf"
+                Placeholder="Digite seu CPF"
+                Background="White" />
+
+            <Label
+                x:Name="lblRG"
+                Text="RG:" />
+
+            <Entry
+                x:Name="etrRG"
+                Placeholder="Digite seu RG"
+                Background="White" />
+
+            <Label 
+                x:Name="lblAuxilio"
+                Text="Auxílio Transporte?" />
+
+            <HorizontalStackLayout>
+                <CheckBox 
+                    x:Name="chkSim"
+                    Color="Black"
+                    IsChecked="False"/>
+                <Label 
+                    Text="Sim"
+                    FontSize="16"
+                    VerticalOptions="Center"
+                    Margin="5,0,0,0"/>
+            </HorizontalStackLayout>
+
+            <VerticalStackLayout Spacing="10">
+                <Button
+                    x:Name="btnCadastro"
+                    Text="Cadastrar"
+                    Background="LightGray"
+                    HorizontalOptions="Center"
+                    WidthRequest="200"/>
+
+                <Button
+                    x:Name="btnLimpar"
+                    Text="Limpar"
+                    Background="LightGray"
+                    HorizontalOptions="Center"
+                    WidthRequest="200"/>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
