@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProjetoNovo2.MainPage">
+
+    <Grid
+        Padding="10"
+        RowSpacing="10"
+        ColumnSpacing="10">
+
+    <Grid.RowDefinitions>
+        <RowDefinition
+            Height="25"/>
+        <RowDefinition
+            Height="45"/>
+        <RowDefinition
+            Height="55"/>
+    </Grid.RowDefinitions>
+
+    <Grid.ColumnDefinitions>
+        <ColumnDefinition/>
+        <ColumnDefinition/>
+        <ColumnDefinition/>
+    </Grid.ColumnDefinitions>
+
+    <Label
+            x:Name="lblMetros"
+            Text="Metros (MT)"
+            Grid.Row="0"
+            Grid.Column="0"/>
+
+
+    <Label
+            x:Name="lblKilometros"
+            Text="Kilometros(KM)"
+            Grid.Row="0"
+            Grid.Column="1"/>
+
+        <Entry
+        x:Name="etrMetros"
+        Grid.Row="1"
+        Grid.Column="0"/>
+
+        <Entry
+            x:Name="etrKilometros"
+            Grid.Row="1"
+            Grid.Column="1"/>
+
+        <Button
+            x:Name="btnConveterMTKM"
+            Text="Converter Metros em Kilometros"
+            Grid.Row="2"
+            Grid.ColumnSpan="2"/>
+
+
+
+    </Grid>
+
+</ContentPage>
